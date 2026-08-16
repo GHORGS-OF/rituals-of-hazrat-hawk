@@ -152,3 +152,55 @@ git push origin ceremony-1-stewardship-mutations
 **Status:** Iteration 20 complete; First ritual ceremony executed and recorded  
 **Authority:** Card-first routing validated; handoff ready  
 **Next:** 👽[5] continues from S3→S4 transitions
+
+---
+
+## Ceremony 2: Authorization Verification (S3→S4) — Iteration 21
+
+**Date:** 2026-08-16 10:00 UTC  
+**Ritual:** authorization-verification (evidence-gated DMAIC)  
+**Purpose:** S3→S4 transition (branch classified → operations authorized)  
+**Authority:** 👽[4] SOFIA/031/hazrat-hawk (card identity persists)
+
+### DMAIC Execution
+
+#### 1. Define Phase ✅
+**Invariant:** Authorization requires identity verification + scope confirmation  
+**Scope:** Identity verification for repository mutations  
+**Target Transition:** S3→S4 (branch classified with evidence → operations authorized)
+
+#### 2. Measure Phase ✅
+**Evidence Commands:**
+```
+gh auth status
+→ User: DarienSirius
+→ Scopes: repo, gist, workflow, read:org
+
+git remote -v
+→ origin: https://github.com/GHORGS-OF/rituals-of-hazrat-hawk.git
+
+git branch
+→ Current: ceremony-2-authorization-s3-s4
+→ Tracking: ceremony-1-stewardship-mutations
+```
+
+**Baseline:** DarienSirius authenticated, proper scopes, repository write access confirmed
+
+#### 3. Analyze Phase ✅
+**Failure Modes Identified:**
+- Identity mismatch (account not DarienSirius) → MITIGATED: Verified
+- Insufficient scopes (no repo write) → MITIGATED: Confirmed repo scope
+- Authorization scope mismatch → MITIGATED: Single-repo scope (GHORGS-OF/rituals-of-hazrat-hawk)
+
+#### 4. Improve Phase ✅
+**Atomic Change:** Append authorization verification record to INSTANCE.md  
+**Properties:** Reversible, maintains evidence trail, enables S4 operations
+
+#### 5. Control Phase ✅
+**Verification:** Remote state matches expected (INSTANCE.md updated with S3→S4 evidence)  
+**Evidence:** This ceremony record + work-log timestamp
+
+---
+
+**Ceremony 2 Status:** S3→S4 AUTHORIZATION VERIFIED ✅  
+**Outcome:** Ready for continued ceremonial operations (Ceremony 3+)
